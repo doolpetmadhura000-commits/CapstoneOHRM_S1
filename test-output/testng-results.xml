@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-27T15:45:17 IST" name="Suite" finished-at="2025-10-27T15:47:04 IST" duration-ms="106395">
+    <groups>
+    </groups>
+    <test started-at="2025-10-27T15:45:17 IST" name="Test" finished-at="2025-10-27T15:47:04 IST" duration-ms="106395">
+      <class name="com.tests.Logintest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:45:16 IST" name="setupReport" finished-at="2025-10-27T15:45:17 IST" duration-ms="1170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="setupDriver()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:45:17 IST" name="setupDriver" finished-at="2025-10-27T15:45:31 IST" duration-ms="13591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDriver -->
+        <test-method signature="f()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:45:31 IST" name="f" finished-at="2025-10-27T15:45:31 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method is-config="true" signature="closeSession()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:45:31 IST" name="closeSession" finished-at="2025-10-27T15:45:31 IST" duration-ms="540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeSession -->
+        <test-method is-config="true" signature="setupDriver()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:45:35 IST" name="setupDriver" finished-at="2025-10-27T15:45:51 IST" duration-ms="15403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDriver -->
+        <test-method signature="loginlogoutTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:45:51 IST" name="loginlogoutTest" data-provider="loginData" finished-at="2025-10-27T15:45:59 IST" duration-ms="8300" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginlogoutTest -->
+        <test-method is-config="true" signature="closeSession()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:45:59 IST" name="closeSession" finished-at="2025-10-27T15:46:00 IST" duration-ms="815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeSession -->
+        <test-method is-config="true" signature="setupDriver()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:00 IST" name="setupDriver" finished-at="2025-10-27T15:46:11 IST" duration-ms="11401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDriver -->
+        <test-method signature="loginlogoutTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:11 IST" name="loginlogoutTest" data-provider="loginData" finished-at="2025-10-27T15:46:16 IST" duration-ms="4800" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Madhu]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[madhu123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginlogoutTest -->
+        <test-method is-config="true" signature="closeSession()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:16 IST" name="closeSession" finished-at="2025-10-27T15:46:16 IST" duration-ms="420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeSession -->
+        <test-method is-config="true" signature="setupDriver()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:16 IST" name="setupDriver" finished-at="2025-10-27T15:46:27 IST" duration-ms="10712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDriver -->
+        <test-method signature="loginlogoutTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:27 IST" name="loginlogoutTest" data-provider="loginData" finished-at="2025-10-27T15:46:32 IST" duration-ms="4827" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Varsha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[varsh123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginlogoutTest -->
+        <test-method is-config="true" signature="closeSession()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:32 IST" name="closeSession" finished-at="2025-10-27T15:46:32 IST" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeSession -->
+        <test-method is-config="true" signature="setupDriver()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:32 IST" name="setupDriver" finished-at="2025-10-27T15:46:42 IST" duration-ms="10079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDriver -->
+        <test-method signature="loginlogoutTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:42 IST" name="loginlogoutTest" data-provider="loginData" finished-at="2025-10-27T15:46:47 IST" duration-ms="4661" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[user1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[user1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginlogoutTest -->
+        <test-method is-config="true" signature="closeSession()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:47 IST" name="closeSession" finished-at="2025-10-27T15:46:48 IST" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeSession -->
+        <test-method is-config="true" signature="setupDriver()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:48 IST" name="setupDriver" finished-at="2025-10-27T15:46:59 IST" duration-ms="10987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupDriver -->
+        <test-method signature="loginlogoutTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:46:59 IST" name="loginlogoutTest" data-provider="loginData" finished-at="2025-10-27T15:47:03 IST" duration-ms="4521" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[user2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[user1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginlogoutTest -->
+        <test-method is-config="true" signature="closeSession()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:47:03 IST" name="closeSession" finished-at="2025-10-27T15:47:04 IST" duration-ms="413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeSession -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:com.tests.Logintest@557caf28]" started-at="2025-10-27T15:47:04 IST" name="flushReport" finished-at="2025-10-27T15:47:05 IST" duration-ms="1418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- com.tests.Logintest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
