@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" parallel="tests" name="CheckOut Test(failed)" verbose="0">
+    <classes>
+      <class name="com.tests.CheckoutTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="testSingleitem"/>
+        </methods>
+      </class> <!-- com.tests.CheckoutTest -->
+    </classes>
+  </test> <!-- CheckOut Test(failed) -->
+  <test thread-count="5" parallel="tests" name="Login Test(failed)" verbose="0">
+    <classes>
+      <class name="com.tests.LoginTest">
+        <methods>
+          <include name="validLoginTest"/>
+          <include name="driverSetUp"/>
+        </methods>
+      </class> <!-- com.tests.LoginTest -->
+    </classes>
+  </test> <!-- Login Test(failed) -->
+  <test thread-count="5" parallel="tests" name="Add to cart test(failed)" verbose="0">
+    <classes>
+      <class name="com.tests.AddtoCartTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testSingleitem"/>
+          <include name="RemoveItems"/>
+          <include name="setUp"/>
+          <include name="testMultipleItem"/>
+        </methods>
+      </class> <!-- com.tests.AddtoCartTest -->
+    </classes>
+  </test> <!-- Add to cart test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
